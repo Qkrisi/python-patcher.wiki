@@ -80,3 +80,33 @@ The prefix received this text: I'm the original text
 The original method received this text: I'm a modified text
 '''
 ```
+
+Pass value to postfix:
+
+```py
+from Patcher import *
+
+class TargetClass:
+    def TargetMethod():
+        print("Original method called")
+
+@Patch(TargetClass, "TargetMethod")
+class Patch1:
+	def prefix(__state):
+		print("Prefix called")
+		yield SetVar("state", "This is a value")
+	
+	def postfix(__state):
+		print(f"Postfix called with this state: {__state}")
+
+PatchAll()
+
+TargetClass.TargetMethod()
+
+'''
+Output:
+Prefix called
+Original method called
+Postfix called with this state: This is a value
+'''
+```
