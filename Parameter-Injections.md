@@ -6,6 +6,10 @@ As you may have noticed, special parameters can be passed to the patched methods
 
 These are:
 
+### Parameter
+
+Any `X` parameter will be the `X` parameter passed to the original method
+
 ### Result
 
 The `__result` parameter is the value that the function will return.
