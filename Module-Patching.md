@@ -2,6 +2,8 @@
 
 You can patch methods of modules, but if another module imported it like `from <module> import <member>`, the member is in the module that imported it and not in the original. So you have to patch it there too
 
+To patch methods in the same script as the patch that isn't contained by any class, use `__import__(__name__)` as module
+
 # Examples
 
 Example #1:
