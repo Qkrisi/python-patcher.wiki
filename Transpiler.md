@@ -4,7 +4,7 @@ If present, the transpiler gets called instead of the original method
 
 *Note*: You can still access the original method by the `__originalMethod` injection
 
-The transpiler can access an exclusive injection called `__instructions` which returns a [Bytecode](https://docs.python.org/3/library/dis.html#dis.Bytecode) object of the original method
+The transpiler can access an exclusive injection called `__instructions` which is a [Bytecode](https://docs.python.org/3/library/dis.html#dis.Bytecode) object of the original method
 
 ## Examples
 
