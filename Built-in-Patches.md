@@ -6,7 +6,6 @@ Patching methods of Built-in classes is supported, but it needs [Forbiddenfruit]
 
 ```py
 from Patcher import *
-import random
 
 @Patch(str, "upper")
 class Patch1:
