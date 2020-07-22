@@ -4,7 +4,7 @@ The prefix gets called before the original method
 
 It can be used to edit arguments of the original method, skip the original method, pass values to the postfix, etc.
 
-For more info about `Stop` and `SetVar`, look at the optional-yieldables page
+For more info about `Stop` and `SetVar`, look at the [Yieldables](https://github.com/Qkrisi/python-patcher/wiki/Optional-Yields) page
 
 ## Examples
 
