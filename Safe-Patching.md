@@ -10,7 +10,7 @@ But after patching it, it needs a reference as it's a classmethod: `random.randi
 
 This can be done by just placing a `None` in place of the `self` argument: `random.randint(None, 1, 2)`
 
-But if the `force` parameter of the Patch decorator is true, it tries to detect these cases and pass a `None` as instance automatically. But it can break if a reference is passed but another parameter is missing.
+But if the `force` parameter of the Patch decorator is true, it tries to detect these cases and pass a `None` as instance automatically. But it may fail if a reference is passed but another parameter is missing.
 
 ## Examples
 
