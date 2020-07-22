@@ -12,4 +12,4 @@
   * [Iterator Patching](https://github.com/Qkrisi/python-patcher/wiki/PatchIter)
 * Manipulation
   * [Parameter Injections](https://github.com/Qkrisi/python-patcher/wiki/Parameter-Injections)
-  * [Yileables](https://github.com/Qkrisi/python-patcher/wiki/Optional-Yields)
+  * [Yieldables](https://github.com/Qkrisi/python-patcher/wiki/Optional-Yields)
