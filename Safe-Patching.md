@@ -4,7 +4,7 @@ Methods that are imported from modules, but need an object reference, but you us
 
 In this example I'll use `random.randint`
 
-The `random.randint` method is a classmethod of `random.Random` but can be ran without a reference, like `random.randint(1, 2)`
+The `random.randint` method is a classmethod of `random.Random` ([source](https://github.com/python/cpython/blob/master/Lib/random.py#L334)) but can be ran without a reference, like `random.randint(1, 2)`
 
 But after patching it, it needs a reference as it's a classmethod: `random.randint(self, a, b)`
 
